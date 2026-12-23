@@ -32,7 +32,7 @@ Self-custodial desktop wallet for the AXE network on Windows, macOS and Linux.
 
 Axe Wallet keeps the private keys on your computer and lets you send, receive and manage AXE without an account with a custodian. The wallet uses a 12-word BIP39 seed phrase, optional AES-256-CBC encryption and manual Coin Control, so you can decide how each payment is built. The status bar shows peer connections, wallet lock state and block sync progress. PrivateSend is available as an opt-in mixing feature for users who need more privacy than the public ledger gives. A built-in atomic swap moves between AXE and BTC or USDT directly from the wallet without a third-party exchange account. The Masternodes tab shows collateral, PoSe score, payout address and the network list when you enable it in Settings > Options > Wallet. The app runs on Windows, macOS and Linux, supports offline cold storage and Tor or SOCKS5 proxy settings, and ships under the MIT licence.
 
-## Wallet tasks and guides
+## Wallet tasks and guides.
 
 Start with the [Axe Wallet download guide](https://github.com/axe-network/axe-wallet-guide/blob/HEAD/axe-wallet-download-guide.md) to pick the file for your system, then follow the [Windows install steps](https://github.com/axe-network/axe-wallet-guide/blob/HEAD/axe-wallet-install-windows.md), the [macOS install guide](https://github.com/axe-network/axe-wallet-guide/blob/HEAD/axe-wallet-install-macos.md) or the [Linux install guide](https://github.com/axe-network/axe-wallet-guide/blob/HEAD/axe-wallet-install-linux.md). The [desktop features guide](https://github.com/axe-network/axe-wallet-guide/blob/HEAD/axe-wallet-desktop-features.md) lists the settings and status bar.
 
